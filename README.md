@@ -46,17 +46,23 @@
 
 ## Demo
 
-Every screenshot below was captured directly from Mouthed running locally in headless Chrome against the bundled [CREMA-D](https://github.com/CheyneyComputerScience/CREMA-D) sample clip — no mockups.
+These are real screenshots of Mouthed running locally on the bundled [CREMA-D](https://github.com/CheyneyComputerScience/CREMA-D) sample clip.
 
-| Live lip tracking | Transcript output |
-| :---: | :---: |
-| <img src="./assets/demo-reading.png" alt="Mouthed zoomed in on lips with live mesh tracking" width="100%"> | <img src="./assets/demo-transcript.png" alt="Mouthed displaying transcribed sentence from the sample clip" width="100%"> |
-| Zooms into the mouth region and highlights active landmarks while reading. | Types the decoded sentence (`I think I have a doctor's appointment`) with one-click copy. |
+**1. It reads your lips.** Mouthed zooms in on the mouth and tracks it with a live mesh.
 
-| Built-in benchmark view | Mobile layout |
-| :---: | :---: |
-| <img src="./assets/demo-accuracy.png" alt="Mouthed accuracy benchmarks panel" width="100%"> | <img src="./assets/demo-mobile.png" alt="Mouthed responsive mobile interface" width="220"> |
-| Expandable **How well it works** panel inside the app sidebar. | Adapts cleanly to narrow viewports with the lip stage stacked above **Typed**. |
+<img src="./assets/demo-reading.png" alt="Mouthed zoomed in on lips with live mesh tracking" width="100%">
+
+**2. It types what you said.** Here it read "I think I have a doctor's appointment". Tap any word to fix it, or copy the text.
+
+<img src="./assets/demo-transcript.png" alt="Mouthed displaying transcribed sentence from the sample clip" width="100%">
+
+**3. It shows how accurate it is.** Open **How well it works** in the sidebar to see the test results.
+
+<img src="./assets/demo-accuracy.png" alt="Mouthed accuracy benchmarks panel" width="100%">
+
+**4. It works on small screens too.** The video sits on top, with the typed text below.
+
+<p align="center"><img src="./assets/demo-mobile.png" alt="Mouthed responsive mobile interface" width="260"></p>
 
 ## Features
 
